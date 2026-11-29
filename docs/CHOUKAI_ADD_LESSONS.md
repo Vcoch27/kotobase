@@ -25,4 +25,6 @@ Mốc thời gian không bắt buộc phải được cung cấp sẵn. Nếu c�
 
 Bạn có thể gửi một thư mục Drive chứa các file, hoặc đính kèm từng audio/video và script. Chỉ cần nói **nhóm, tên bài và thứ tự**; nếu không có mốc hoặc bản dịch, mình sẽ tạo chúng và kiểm tra lại với audio. Không cần tự sửa JSON.
 
-Hiện thư viện có 8 bài (4 TNCS, 4 TNCN). Số bài và danh sách nhóm trên giao diện được lấy từ dữ liệu, nên thêm nhóm/bài mới không cần sửa bộ đếm hay mã giao diện.
+Hiện thư viện có 16 bài (TNCS bài 1–8, TNCN Unit 9–16). Đợt thêm ngày 29/11/2026 dùng Topic 5–8 cho TNCS bài 5–8 và file U13–U16 cho TNCN Unit 13–16. Script mới được chép và biên tập từ audio; phần luyện của các file TNCN bắt đầu từ hội thoại, bỏ qua lời đọc tiêu đề đầu file. Mỗi bài lưu link Drive của chính audio nguồn.
+
+Số bài và danh sách nhóm trên giao diện được lấy từ dữ liệu, nên thêm nhóm/bài mới không cần sửa bộ đếm hay mã giao diện.

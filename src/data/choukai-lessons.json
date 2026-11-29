@@ -534,6 +534,631 @@
     ]
   },
   {
+    "id": "tncs-5",
+    "group": "TNCS",
+    "title": "Bài 5 · Tập hot yoga",
+    "filename": "Topic 5.mp3",
+    "audio": "/choukai/tncs-5.mp3",
+    "source": "https://drive.google.com/file/d/1ntZ7lvHCTrYr7PeCSOFtjmYMzxSyzKoB/view",
+    "note": "Script được chép từ audio và biên tập lại; các đoạn luyện bắt đầu từ nội dung hội thoại.",
+    "cues": [
+      {
+        "start": 0.44,
+        "end": 3.16,
+        "speaker": "チェ",
+        "ja": "あ、山口(やまぐち)さん、久(ひさ)しぶりですね。",
+        "vi": "A, Yamaguchi, lâu rồi không gặp nhỉ."
+      },
+      {
+        "start": 3.08,
+        "end": 6.05,
+        "speaker": "山口",
+        "ja": "ああ、チェさん、しばらくですね。",
+        "vi": "À, Che, cũng lâu rồi nhỉ."
+      },
+      {
+        "start": 6.41,
+        "end": 8.03,
+        "speaker": "山口",
+        "ja": "最近(さいきん)どうですか。",
+        "vi": "Dạo này bạn thế nào?"
+      },
+      {
+        "start": 8.11,
+        "end": 13.23,
+        "speaker": "チェ",
+        "ja": "おかげさまで、私(わたし)、最近(さいきん)、体(からだ)の調子(ちょうし)がすごくいいんですよ。",
+        "vi": "Nhờ trời, gần đây sức khỏe của tôi rất tốt."
+      },
+      {
+        "start": 13.15,
+        "end": 14.19,
+        "speaker": "山口",
+        "ja": "へえ。",
+        "vi": "Ồ, vậy à."
+      },
+      {
+        "start": 14.55,
+        "end": 18.37,
+        "speaker": "チェ",
+        "ja": "実(じつ)は私(わたし)、最近(さいきん)ヨガを始(はじ)めたんです。",
+        "vi": "Thật ra gần đây tôi bắt đầu tập yoga."
+      },
+      {
+        "start": 18.29,
+        "end": 21.17,
+        "speaker": "チェ",
+        "ja": "ホットヨガです。いいですよ。",
+        "vi": "Là yoga nóng. Hay lắm đấy."
+      },
+      {
+        "start": 21.09,
+        "end": 25.43,
+        "speaker": "山口",
+        "ja": "へえ、ホットヨガ？それってどんなの？",
+        "vi": "Ồ, yoga nóng à? Đó là kiểu tập như thế nào?"
+      },
+      {
+        "start": 25.46,
+        "end": 29.53,
+        "speaker": "チェ",
+        "ja": "えっと、暑(あつ)い部屋(へや)の中(なか)でヨガをするんです。",
+        "vi": "Ừm, mình tập yoga trong một căn phòng nóng."
+      },
+      {
+        "start": 31.31,
+        "end": 33.95,
+        "speaker": "チェ",
+        "ja": "体(からだ)をゆっくり伸(の)ばしていくんですけど、",
+        "vi": "Mình từ từ duỗi cơ thể ra,"
+      },
+      {
+        "start": 33.87,
+        "end": 39.03,
+        "speaker": "チェ",
+        "ja": "初(はじ)めはうまくできなくて、「痛(いた)い、できない」っていうことばかりで、",
+        "vi": "nhưng lúc đầu tôi tập không được, cứ kêu “đau quá, không làm được”."
+      },
+      {
+        "start": 39.71,
+        "end": 43.41,
+        "speaker": "チェ",
+        "ja": "でも他(ほか)の人(ひと)はみんな楽々(らくらく)やってるんですよね。",
+        "vi": "Vậy mà những người khác đều tập rất nhẹ nhàng."
+      },
+      {
+        "start": 43.68,
+        "end": 44.76,
+        "speaker": "山口",
+        "ja": "そうなの。",
+        "vi": "Vậy à."
+      },
+      {
+        "start": 45.15,
+        "end": 50.16,
+        "speaker": "チェ",
+        "ja": "それが、続(つづ)けていたら私(わたし)でもだんだんできるようになってきて、",
+        "vi": "Rồi cứ kiên trì tập, ngay cả tôi cũng dần làm được."
+      },
+      {
+        "start": 50.08,
+        "end": 50.82,
+        "speaker": "山口",
+        "ja": "へえ。",
+        "vi": "Ồ."
+      },
+      {
+        "start": 51.61,
+        "end": 56.36,
+        "speaker": "チェ",
+        "ja": "汗(あせ)がだらだら出(で)るから、終(お)わった後(あと)のシャワーがすごく気持(きも)ちいいんです。",
+        "vi": "Vì mồ hôi chảy đầm đìa nên tắm sau buổi tập rất dễ chịu."
+      },
+      {
+        "start": 56.28,
+        "end": 57.18,
+        "speaker": "山口",
+        "ja": "そう。",
+        "vi": "Vậy à."
+      },
+      {
+        "start": 57.59,
+        "end": 62.75,
+        "speaker": "チェ",
+        "ja": "最近(さいきん)は夜(よる)もぐっすり眠(ねむ)れるようになって、体調(たいちょう)もいいんですよ。",
+        "vi": "Gần đây tôi còn ngủ ngon vào ban đêm và thấy khỏe hơn nữa."
+      },
+      {
+        "start": 63.33,
+        "end": 64.71,
+        "speaker": "チェ",
+        "ja": "おすすめです。",
+        "vi": "Tôi rất khuyên nên thử đấy."
+      },
+      {
+        "start": 64.63,
+        "end": 67.27,
+        "speaker": "山口",
+        "ja": "そうですか。それは良(よ)さそうですね。",
+        "vi": "Vậy à. Nghe có vẻ hay đấy nhỉ."
+      }
+    ]
+  },
+  {
+    "id": "tncs-6",
+    "group": "TNCS",
+    "title": "Bài 6 · Chuyện Thủy Hử",
+    "filename": "Topic 6.mp3",
+    "audio": "/choukai/tncs-6.mp3",
+    "source": "https://drive.google.com/file/d/1AiIyEjLNzTivYp_VjS6BvkUXRupeh35m/view",
+    "note": "Script được chép từ audio và biên tập lại; các đoạn luyện bắt đầu từ nội dung hội thoại.",
+    "cues": [
+      {
+        "start": 1.34,
+        "end": 4.44,
+        "speaker": "チョウ",
+        "ja": "原(はら)さんは本当(ほんとう)に漫画好(まんがず)きですね。",
+        "vi": "Anh Hara đúng là thích truyện tranh nhỉ."
+      },
+      {
+        "start": 5.44,
+        "end": 7.8,
+        "speaker": "原",
+        "ja": "ええ、漫画(まんが)は面白(おもしろ)いですからね。",
+        "vi": "Vâng, vì truyện tranh thú vị mà."
+      },
+      {
+        "start": 8.3,
+        "end": 10.3,
+        "speaker": "原",
+        "ja": "チョウさんも漫画(まんが)を読(よ)みますか。",
+        "vi": "Anh Chō cũng đọc truyện tranh chứ?"
+      },
+      {
+        "start": 10.46,
+        "end": 13.72,
+        "speaker": "チョウ",
+        "ja": "うーん、漫画(まんが)はあまり読(よ)まないですね。",
+        "vi": "Ừm, tôi không đọc truyện tranh mấy."
+      },
+      {
+        "start": 14.94,
+        "end": 18.26,
+        "speaker": "チョウ",
+        "ja": "でも中国(ちゅうごく)古典(こてん)の漫画(まんが)なら子供(こども)の頃(ころ)読(よ)みました。",
+        "vi": "Nhưng hồi nhỏ tôi có đọc truyện tranh chuyển thể từ tác phẩm cổ điển Trung Quốc."
+      },
+      {
+        "start": 18.18,
+        "end": 20.24,
+        "speaker": "原",
+        "ja": "へえ、例(たと)えば？",
+        "vi": "Ồ, chẳng hạn như truyện nào?"
+      },
+      {
+        "start": 22.16,
+        "end": 25.16,
+        "speaker": "チョウ",
+        "ja": "そうですね、私(わたし)が好(す)きだったのは水滸伝(すいこでん)です。",
+        "vi": "Để xem nào, truyện tôi từng thích là Thủy Hử."
+      },
+      {
+        "start": 25.08,
+        "end": 27.5,
+        "speaker": "原",
+        "ja": "へえ、どんな話(はなし)なんですか。",
+        "vi": "Ồ, đó là câu chuyện như thế nào?"
+      },
+      {
+        "start": 27.42,
+        "end": 35.46,
+        "speaker": "チョウ",
+        "ja": "水滸伝(すいこでん)は、百八人(ひゃくはちにん)の男(おとこ)が悪(わる)い金持(かねも)ちや権力者(けんりょくしゃ)と戦(たたか)う話(はなし)です。",
+        "vi": "Thủy Hử kể về 108 người đàn ông chiến đấu chống lại những kẻ giàu có và cầm quyền xấu xa."
+      },
+      {
+        "start": 36.0,
+        "end": 38.16,
+        "speaker": "チョウ",
+        "ja": "いろいろな話(はなし)があるんですけど、",
+        "vi": "Trong đó có nhiều câu chuyện khác nhau,"
+      },
+      {
+        "start": 38.9,
+        "end": 39.52,
+        "speaker": "チョウ",
+        "ja": "そうですね、",
+        "vi": "để xem nào,"
+      },
+      {
+        "start": 40.72,
+        "end": 45.98,
+        "speaker": "チョウ",
+        "ja": "私(わたし)が一番(いちばん)好(す)きなのは、武松(ぶしょう)という酒飲(さけの)みの大男(おおおとこ)の話(はなし)ですね。",
+        "vi": "tôi thích nhất chuyện về một người đàn ông to lớn, hay uống rượu, tên là Võ Tòng."
+      },
+      {
+        "start": 46.36,
+        "end": 48.5,
+        "speaker": "原",
+        "ja": "酒飲(さけの)みの大男(おおおとこ)の話(はなし)？",
+        "vi": "Chuyện về một người đàn ông to lớn hay uống rượu à?"
+      },
+      {
+        "start": 48.7,
+        "end": 49.32,
+        "speaker": "チョウ",
+        "ja": "ええ。",
+        "vi": "Vâng."
+      },
+      {
+        "start": 50.1,
+        "end": 55.22,
+        "speaker": "チョウ",
+        "ja": "ある日(ひ)、武松(ぶしょう)はいつものように飲(の)み屋(や)で酒(さけ)を飲(の)んで酔(よ)っ払(はら)うんですけど、",
+        "vi": "Một hôm, Võ Tòng lại uống say ở quán rượu như mọi khi."
+      },
+      {
+        "start": 55.72,
+        "end": 64.74,
+        "speaker": "チョウ",
+        "ja": "店(みせ)を出(で)る時(とき)、店(みせ)の人(ひと)に「この先(さき)の山(やま)には人食(ひとく)い虎(とら)がいるから、絶対(ぜったい)に一人(ひとり)では行(い)かない方(ほう)がいい」って言(い)われるんです。",
+        "vi": "Lúc rời quán, ông được người trong quán dặn: “Trên núi phía trước có hổ ăn thịt người, nhất định đừng đi một mình.”"
+      },
+      {
+        "start": 65.94,
+        "end": 70.38,
+        "speaker": "チョウ",
+        "ja": "でも武松(ぶしょう)は酔(よ)っ払(はら)ったまま山(やま)に行(い)って寝(ね)てしまいます。",
+        "vi": "Nhưng Võ Tòng vẫn say khướt đi lên núi rồi ngủ thiếp đi."
+      },
+      {
+        "start": 71.72,
+        "end": 78.32,
+        "speaker": "チョウ",
+        "ja": "すると突然(とつぜん)そこに大(おお)きな虎(とら)が現(あらわ)れるんですが、武松(ぶしょう)はたった一人(ひとり)で虎(とら)と戦(たたか)います。",
+        "vi": "Bỗng một con hổ lớn xuất hiện, và Võ Tòng một mình chiến đấu với nó."
+      },
+      {
+        "start": 79.7,
+        "end": 84.34,
+        "speaker": "チョウ",
+        "ja": "そして最後(さいご)は虎(とら)に馬乗(うまの)りになって、頭(あたま)をぼかぼか殴(なぐ)って、",
+        "vi": "Cuối cùng ông cưỡi lên lưng hổ, đấm liên tiếp vào đầu nó,"
+      },
+      {
+        "start": 84.26,
+        "end": 87.14,
+        "speaker": "チョウ",
+        "ja": "虎(とら)を退治(たいじ)してしまうって話(はなし)です。",
+        "vi": "và đánh chết con hổ. Câu chuyện là như vậy."
+      },
+      {
+        "start": 88.2,
+        "end": 90.08,
+        "speaker": "原",
+        "ja": "そんな話(はなし)があるんですか。",
+        "vi": "Có câu chuyện như thế sao?"
+      }
+    ]
+  },
+  {
+    "id": "tncs-7",
+    "group": "TNCS",
+    "title": "Bài 7 · Võ thuật Arnis",
+    "filename": "Topic 7.mp3",
+    "audio": "/choukai/tncs-7.mp3",
+    "source": "https://drive.google.com/file/d/1mqC-abDQ1RKnZuY9JhinoW8ecb_PpTaQ/view",
+    "note": "Script được chép từ audio và biên tập lại; các đoạn luyện bắt đầu từ nội dung hội thoại.",
+    "cues": [
+      {
+        "start": 1.3,
+        "end": 2.82,
+        "speaker": "A",
+        "ja": "いい試合(しあい)でしたね。",
+        "vi": "Trận đấu hay thật nhỉ."
+      },
+      {
+        "start": 3.48,
+        "end": 7.82,
+        "speaker": "B",
+        "ja": "ええ、フィリピンの人(ひと)は本当(ほんとう)にバスケットボールが好(す)きですね。",
+        "vi": "Vâng, người Philippines quả thật rất thích bóng rổ."
+      },
+      {
+        "start": 8.56,
+        "end": 13.16,
+        "speaker": "B",
+        "ja": "ところで、フィリピンには伝統的(でんとうてき)なスポーツって何(なに)かありますか。",
+        "vi": "Nhân tiện, ở Philippines có môn thể thao truyền thống nào không?"
+      },
+      {
+        "start": 14.1,
+        "end": 18.46,
+        "speaker": "A",
+        "ja": "そうですね、フィリピンにはアーニスという武術(ぶじゅつ)があります。",
+        "vi": "Có đấy, Philippines có một môn võ gọi là Arnis."
+      },
+      {
+        "start": 19.18,
+        "end": 23.48,
+        "speaker": "A",
+        "ja": "エスクリマとかカリとか呼(よ)ばれることもありますが、知(し)っていますか。",
+        "vi": "Nó còn được gọi là Eskrima hoặc Kali. Anh đã nghe đến chưa?"
+      },
+      {
+        "start": 23.4,
+        "end": 26.46,
+        "speaker": "B",
+        "ja": "いえ、どんな武術(ぶじゅつ)なんですか。",
+        "vi": "Chưa, đó là môn võ như thế nào?"
+      },
+      {
+        "start": 26.82,
+        "end": 31.0,
+        "speaker": "A",
+        "ja": "うーん、アーニスはフェンシングに似(に)てるんですが、",
+        "vi": "Ừm, Arnis khá giống đấu kiếm,"
+      },
+      {
+        "start": 31.22,
+        "end": 34.78,
+        "speaker": "A",
+        "ja": "素手(すで)でやることも、棒(ぼう)やナイフを使(つか)うこともあります。",
+        "vi": "có lúc đánh tay không, có lúc dùng gậy hoặc dao."
+      },
+      {
+        "start": 36.1,
+        "end": 38.82,
+        "speaker": "A",
+        "ja": "武器(ぶき)を持(も)った相手(あいて)の攻撃(こうげき)を避(さ)けて、",
+        "vi": "Môn võ này còn có kỹ thuật tránh đòn của đối thủ có vũ khí,"
+      },
+      {
+        "start": 39.06,
+        "end": 41.88,
+        "speaker": "A",
+        "ja": "その武器(ぶき)を使(つか)えなくする技(わざ)もあるんですよ。",
+        "vi": "rồi vô hiệu hóa vũ khí của đối phương nữa."
+      },
+      {
+        "start": 42.1,
+        "end": 43.04,
+        "speaker": "B",
+        "ja": "へえ。",
+        "vi": "Ồ, vậy à."
+      },
+      {
+        "start": 43.26,
+        "end": 46.4,
+        "speaker": "A",
+        "ja": "アーニスはフィリピンに昔(むかし)からありましたが、",
+        "vi": "Arnis đã có ở Philippines từ rất lâu,"
+      },
+      {
+        "start": 46.6,
+        "end": 50.06,
+        "speaker": "A",
+        "ja": "スペイン人(じん)が来(く)ると、ヨーロッパのフェンシングと混(ま)ざって、",
+        "vi": "sau khi người Tây Ban Nha đến, nó kết hợp với đấu kiếm châu Âu,"
+      },
+      {
+        "start": 49.98,
+        "end": 52.2,
+        "speaker": "A",
+        "ja": "今(いま)の形(かたち)になったそうですよ。",
+        "vi": "và được cho là đã trở thành hình thức hiện nay."
+      },
+      {
+        "start": 52.12,
+        "end": 53.62,
+        "speaker": "B",
+        "ja": "そうなんですか。",
+        "vi": "Ra là vậy à."
+      },
+      {
+        "start": 53.84,
+        "end": 57.5,
+        "speaker": "A",
+        "ja": "実(じつ)はアーニスはフィリピンの国技(こくぎ)になってるんですよ。",
+        "vi": "Thật ra Arnis đã trở thành môn thể thao quốc gia của Philippines đấy."
+      },
+      {
+        "start": 57.82,
+        "end": 59.02,
+        "speaker": "B",
+        "ja": "国技(こくぎ)ですか。",
+        "vi": "Môn thể thao quốc gia à?"
+      },
+      {
+        "start": 59.46,
+        "end": 64.02,
+        "speaker": "A",
+        "ja": "私(わたし)は子供(こども)の頃(ころ)、学校(がっこう)で習(なら)いましたけど、とても楽(たの)しかったです。",
+        "vi": "Hồi nhỏ tôi đã học ở trường và thấy rất thú vị."
+      },
+      {
+        "start": 64.78,
+        "end": 66.9,
+        "speaker": "A",
+        "ja": "知(し)り合(あ)いに上手(じょうず)な人(ひと)がいますから、",
+        "vi": "Tôi có người quen chơi môn này rất giỏi,"
+      },
+      {
+        "start": 67.12,
+        "end": 70.08,
+        "speaker": "A",
+        "ja": "よかったら今度(こんど)一緒(いっしょ)に見(み)に行(い)きませんか。",
+        "vi": "nếu anh muốn thì lần tới cùng đi xem nhé?"
+      },
+      {
+        "start": 70.4,
+        "end": 73.32,
+        "speaker": "B",
+        "ja": "へえ、じゃあ、一度(いちど)連(つ)れてってください。",
+        "vi": "Ồ, vậy hôm nào cho tôi đi cùng nhé."
+      }
+    ]
+  },
+  {
+    "id": "tncs-8",
+    "group": "TNCS",
+    "title": "Bài 8 · Thiết bị tìm đồ",
+    "filename": "Topic 8.mp3",
+    "audio": "/choukai/tncs-8.mp3",
+    "source": "https://drive.google.com/file/d/14s1crtT3zBlXQxmNv015KKtxLLmWVI_q/view",
+    "note": "Script được chép từ audio và biên tập lại; các đoạn luyện bắt đầu từ nội dung hội thoại.",
+    "cues": [
+      {
+        "start": 1.18,
+        "end": 4.72,
+        "speaker": "A",
+        "ja": "今朝(けさ)、携帯(けいたい)が見(み)つからなくて大変(たいへん)でしたよ。",
+        "vi": "Sáng nay tôi không tìm thấy điện thoại nên khổ sở lắm."
+      },
+      {
+        "start": 4.64,
+        "end": 5.84,
+        "speaker": "ステイシー",
+        "ja": "そうですか。",
+        "vi": "Vậy à."
+      },
+      {
+        "start": 5.76,
+        "end": 10.68,
+        "speaker": "ステイシー",
+        "ja": "そういえば、私(わたし)、最近(さいきん)いいもの買(か)ったんですよ。",
+        "vi": "Nhắc mới nhớ, gần đây tôi mua được một món hay lắm."
+      },
+      {
+        "start": 11.1,
+        "end": 13.02,
+        "speaker": "A",
+        "ja": "へえ、いいものって何(なん)ですか。",
+        "vi": "Ồ, món gì hay vậy?"
+      },
+      {
+        "start": 12.94,
+        "end": 15.38,
+        "speaker": "ステイシー",
+        "ja": "探(さが)し物(もの)探知機(たんちき)です。",
+        "vi": "Là thiết bị dò tìm đồ thất lạc."
+      },
+      {
+        "start": 15.74,
+        "end": 18.5,
+        "speaker": "ステイシー",
+        "ja": "日本(にほん)で買(か)ったんですが、便利(べんり)ですよ。",
+        "vi": "Tôi mua ở Nhật, tiện lắm."
+      },
+      {
+        "start": 18.94,
+        "end": 21.94,
+        "speaker": "ステイシー",
+        "ja": "なくした物(もの)の場所(ばしょ)を教(おし)えてくれるんです。",
+        "vi": "Nó cho mình biết đồ bị mất đang ở đâu."
+      },
+      {
+        "start": 22.22,
+        "end": 25.12,
+        "speaker": "A",
+        "ja": "へえ、それってどんな物(もの)なんですか。",
+        "vi": "Ồ, nó là một thiết bị như thế nào?"
+      },
+      {
+        "start": 25.42,
+        "end": 28.52,
+        "speaker": "ステイシー",
+        "ja": "えっと、親機(おやき)と子機(こき)があって、",
+        "vi": "Ừm, nó gồm một thiết bị chính và các thiết bị con."
+      },
+      {
+        "start": 28.44,
+        "end": 31.7,
+        "speaker": "ステイシー",
+        "ja": "子機(こき)はコインぐらいの大(おお)きさなんですけど、",
+        "vi": "Thiết bị con có kích thước khoảng một đồng xu,"
+      },
+      {
+        "start": 31.98,
+        "end": 36.2,
+        "speaker": "ステイシー",
+        "ja": "それを鍵(かぎ)とか、なくしたら困(こま)る物(もの)につけるんです。",
+        "vi": "mình gắn nó vào chìa khóa hoặc những thứ mà mất sẽ rất phiền."
+      },
+      {
+        "start": 37.06,
+        "end": 41.66,
+        "speaker": "ステイシー",
+        "ja": "で、親機(おやき)のボタンを押(お)すと、子機(こき)がピピピって鳴(な)って、",
+        "vi": "Khi bấm nút trên thiết bị chính, thiết bị con sẽ kêu “bíp bíp bíp”,"
+      },
+      {
+        "start": 41.58,
+        "end": 43.6,
+        "speaker": "ステイシー",
+        "ja": "どこにあるかわかるんです。",
+        "vi": "nhờ vậy mình biết nó đang ở đâu."
+      },
+      {
+        "start": 43.52,
+        "end": 45.84,
+        "speaker": "A",
+        "ja": "へえ、そんなのがあるんですか。",
+        "vi": "Ồ, có thứ như thế nữa à?"
+      },
+      {
+        "start": 45.76,
+        "end": 51.72,
+        "speaker": "ステイシー",
+        "ja": "私(わたし)は財布(さいふ)とか車(くるま)の鍵(かぎ)とか家(いえ)の鍵(かぎ)とかにつけてます。",
+        "vi": "Tôi gắn vào ví, chìa khóa xe và chìa khóa nhà."
+      },
+      {
+        "start": 51.64,
+        "end": 52.82,
+        "speaker": "A",
+        "ja": "そうですか。",
+        "vi": "Vậy à."
+      },
+      {
+        "start": 52.74,
+        "end": 59.16,
+        "speaker": "ステイシー",
+        "ja": "例(たと)えば朝(あさ)なんか、「あ、車(くるま)の鍵(かぎ)がない」って時(とき)はピピピ、",
+        "vi": "Chẳng hạn buổi sáng, lúc nghĩ “Ôi, không thấy chìa khóa xe” thì tôi bấm cho nó kêu bíp bíp bíp."
+      },
+      {
+        "start": 59.08,
+        "end": 63.82,
+        "speaker": "ステイシー",
+        "ja": "「財布(さいふ)がない」って時(とき)はピピピ、みたいに使(つか)ってます。",
+        "vi": "Hay khi không thấy ví thì cũng bíp bíp bíp. Tôi dùng nó như vậy."
+      },
+      {
+        "start": 63.84,
+        "end": 70.06,
+        "speaker": "ステイシー",
+        "ja": "私(わたし)、物(もの)をなくすことが多(おお)くて、しょっちゅうパニックになってたんですけど、",
+        "vi": "Tôi hay làm thất lạc đồ và trước đây thường xuyên cuống lên,"
+      },
+      {
+        "start": 69.98,
+        "end": 74.14,
+        "speaker": "ステイシー",
+        "ja": "これを使(つか)うようになってから、そういうことがなくなりました。",
+        "vi": "nhưng từ khi dùng thiết bị này thì không còn như thế nữa."
+      },
+      {
+        "start": 74.14,
+        "end": 78.1,
+        "speaker": "A",
+        "ja": "でもステイシーさんなら、親機(おやき)の方(ほう)をなくしそうですね。",
+        "vi": "Nhưng với chị Stacey thì có khi lại làm mất cả thiết bị chính ấy nhỉ."
+      }
+    ]
+  },
+  {
     "id": "tncn-9",
     "group": "TNCN",
     "title": "Unit 9 · Bàn giao kiểm thử",
@@ -1085,6 +1710,610 @@
         "ja": "じゃあよろしく",
         "vi": "Vậy nhờ anh nhé.",
         "end": 70.43
+      }
+    ]
+  },
+  {
+    "id": "tncn-13",
+    "group": "TNCN",
+    "title": "Unit 13 · Kiểm tra kiểu dữ liệu",
+    "filename": "U13・モデル会話.mp3",
+    "audio": "/choukai/tncn-13.mp3",
+    "source": "https://drive.google.com/file/d/16g1x8oyje-7exK5wx8UpwDosuZptb7B7/view",
+    "note": "Script được chép từ audio và biên tập lại; các đoạn luyện bắt đầu từ nội dung hội thoại.",
+    "cues": [
+      {
+        "start": 9.4,
+        "end": 11.66,
+        "speaker": "Đồng nghiệp",
+        "ja": "リーさん、ちょっといいですか。",
+        "vi": "Anh/chị Lee, tôi hỏi một chút được không?"
+      },
+      {
+        "start": 11.94,
+        "end": 12.56,
+        "speaker": "リー",
+        "ja": "はい。",
+        "vi": "Vâng."
+      },
+      {
+        "start": 13.06,
+        "end": 17.6,
+        "speaker": "Đồng nghiệp",
+        "ja": "店舗(てんぽ)情報管理(じょうほうかんり)機能(きのう)を担当(たんとう)したのはリーさんでしたよね。",
+        "vi": "Người phụ trách chức năng quản lý thông tin cửa hàng là anh/chị Lee, đúng không?"
+      },
+      {
+        "start": 17.86,
+        "end": 19.16,
+        "speaker": "リー",
+        "ja": "はい、私(わたし)です。",
+        "vi": "Vâng, là tôi."
+      },
+      {
+        "start": 19.34,
+        "end": 27.28,
+        "speaker": "Đồng nghiệp",
+        "ja": "実(じつ)は今(いま)、店舗(てんぽ)情報管理(じょうほうかんり)機能(きのう)と販売(はんばい)管理機能(かんりきのう)の結合(けつごう)テストをしているんですが、",
+        "vi": "Hiện tôi đang kiểm thử tích hợp chức năng quản lý thông tin cửa hàng với chức năng quản lý bán hàng,"
+      },
+      {
+        "start": 27.66,
+        "end": 31.46,
+        "speaker": "Đồng nghiệp",
+        "ja": "店舗(てんぽ)マスターを参照(さんしょう)するとエラーが出(で)てしまうんです。",
+        "vi": "nhưng khi tham chiếu bảng danh mục cửa hàng thì xảy ra lỗi."
+      },
+      {
+        "start": 31.8,
+        "end": 36.08,
+        "speaker": "リー",
+        "ja": "そうなんですか。店舗(てんぽ)情報(じょうほう)側(がわ)の問題(もんだい)ですか。",
+        "vi": "Vậy sao? Là vấn đề phía thông tin cửa hàng à?"
+      },
+      {
+        "start": 36.4,
+        "end": 41.0,
+        "speaker": "Đồng nghiệp",
+        "ja": "そうかもしれません。それで、ちょっと確認(かくにん)したいんですが、",
+        "vi": "Có thể là vậy. Vì thế tôi muốn xác nhận một chút."
+      },
+      {
+        "start": 41.22,
+        "end": 45.46,
+        "speaker": "Đồng nghiệp",
+        "ja": "店舗(てんぽ)マスターの主(しゅ)キーは店舗(てんぽ)コードに設定(せってい)されていますか。",
+        "vi": "Khóa chính của bảng danh mục cửa hàng đã được đặt là mã cửa hàng chưa?"
+      },
+      {
+        "start": 45.38,
+        "end": 47.34,
+        "speaker": "リー",
+        "ja": "はい、そうしてあります。",
+        "vi": "Vâng, tôi đã thiết lập như vậy."
+      },
+      {
+        "start": 47.72,
+        "end": 53.18,
+        "speaker": "Đồng nghiệp",
+        "ja": "そうですか。じゃあ、店舗(てんぽ)コードのデータ型(がた)はどうなっていますか。",
+        "vi": "Vậy à. Thế mã cửa hàng đang dùng kiểu dữ liệu gì?"
+      },
+      {
+        "start": 53.6,
+        "end": 55.84,
+        "speaker": "リー",
+        "ja": "整数型(せいすうがた)にしてあると思(おも)いますが。",
+        "vi": "Tôi nghĩ tôi đã đặt là kiểu số nguyên."
+      },
+      {
+        "start": 56.18,
+        "end": 59.24,
+        "speaker": "Đồng nghiệp",
+        "ja": "仕様書(しようしょ)ではテキスト型(がた)になっているので、",
+        "vi": "Trong tài liệu đặc tả thì đó là kiểu văn bản,"
+      },
+      {
+        "start": 59.16,
+        "end": 61.38,
+        "speaker": "Đồng nghiệp",
+        "ja": "仕様書(しようしょ)の通(とお)りにしてください。",
+        "vi": "nên hãy làm đúng theo tài liệu đặc tả."
+      },
+      {
+        "start": 61.64,
+        "end": 63.36,
+        "speaker": "リー",
+        "ja": "え、そうでしたか。",
+        "vi": "Ơ, thế ạ?"
+      },
+      {
+        "start": 63.28,
+        "end": 65.7,
+        "speaker": "リー",
+        "ja": "すみません。すぐ直(なお)します。",
+        "vi": "Xin lỗi, tôi sẽ sửa ngay."
+      },
+      {
+        "start": 66.04,
+        "end": 66.74,
+        "speaker": "Đồng nghiệp",
+        "ja": "お願(ねが)いします。",
+        "vi": "Nhờ anh/chị nhé."
+      },
+      {
+        "start": 67.44,
+        "end": 70.0,
+        "speaker": "リー",
+        "ja": "つまり、店舗名(てんぽめい)だけでなく、",
+        "vi": "Tức là không chỉ tên cửa hàng,"
+      },
+      {
+        "start": 69.92,
+        "end": 73.5,
+        "speaker": "リー",
+        "ja": "店舗(てんぽ)コードもテキスト型(がた)にするということですね。",
+        "vi": "mà cả mã cửa hàng cũng phải đặt là kiểu văn bản, đúng không?"
+      },
+      {
+        "start": 73.42,
+        "end": 75.84,
+        "speaker": "Đồng nghiệp",
+        "ja": "その通(とお)りです。よろしく。",
+        "vi": "Đúng như vậy. Nhờ anh/chị nhé."
+      }
+    ]
+  },
+  {
+    "id": "tncn-14",
+    "group": "TNCN",
+    "title": "Unit 14 · Chuẩn bị kiểm thử hệ thống",
+    "filename": "U14・モデル会話.mp3",
+    "audio": "/choukai/tncn-14.mp3",
+    "source": "https://drive.google.com/file/d/118EkdkeUtEuYJBmXe7xCHUWAzwWsLS79/view",
+    "note": "Script được chép từ audio và biên tập lại; các đoạn luyện bắt đầu từ nội dung hội thoại.",
+    "cues": [
+      {
+        "start": 9.22,
+        "end": 11.26,
+        "speaker": "ラジュ",
+        "ja": "大沢(おおさわ)さん、すみません。",
+        "vi": "Anh Ōsawa, cho tôi hỏi một chút."
+      },
+      {
+        "start": 11.18,
+        "end": 12.14,
+        "speaker": "大沢",
+        "ja": "はい。",
+        "vi": "Vâng."
+      },
+      {
+        "start": 12.66,
+        "end": 16.0,
+        "speaker": "ラジュ",
+        "ja": "昨日(きのう)のバグですが、修正(しゅうせい)が終(お)わりました。",
+        "vi": "Về lỗi hôm qua, tôi đã sửa xong rồi."
+      },
+      {
+        "start": 16.66,
+        "end": 20.02,
+        "speaker": "大沢",
+        "ja": "お疲(つか)れ様(さま)。回帰(かいき)テストはしましたか。",
+        "vi": "Vất vả rồi. Anh đã kiểm thử hồi quy chưa?"
+      },
+      {
+        "start": 20.34,
+        "end": 23.66,
+        "speaker": "ラジュ",
+        "ja": "はい、やってあります。これがバグ票(ひょう)です。",
+        "vi": "Vâng, tôi đã làm rồi. Đây là phiếu ghi lỗi."
+      },
+      {
+        "start": 23.86,
+        "end": 28.42,
+        "speaker": "大沢",
+        "ja": "わかりました。最新版(さいしんばん)はアーカイブにチェックインしてありますね。",
+        "vi": "Được rồi. Anh đã check-in phiên bản mới nhất vào kho lưu trữ rồi chứ?"
+      },
+      {
+        "start": 28.34,
+        "end": 30.18,
+        "speaker": "ラジュ",
+        "ja": "あ、まだです。",
+        "vi": "À, vẫn chưa ạ."
+      },
+      {
+        "start": 30.6,
+        "end": 34.66,
+        "speaker": "大沢",
+        "ja": "結合(けつごう)テストを再開(さいかい)しますから、すぐにチェックインしてください。",
+        "vi": "Chúng ta sẽ tiếp tục kiểm thử tích hợp, nên hãy check-in ngay nhé."
+      },
+      {
+        "start": 34.58,
+        "end": 35.76,
+        "speaker": "ラジュ",
+        "ja": "わかりました。",
+        "vi": "Tôi hiểu rồi."
+      },
+      {
+        "start": 36.24,
+        "end": 39.78,
+        "speaker": "大沢",
+        "ja": "このバグが潰(つぶ)せれば、結合(けつごう)テストは終(お)わりです。",
+        "vi": "Nếu khắc phục được lỗi này thì kiểm thử tích hợp sẽ hoàn tất."
+      },
+      {
+        "start": 40.88,
+        "end": 43.14,
+        "speaker": "ラジュ",
+        "ja": "それでは、次(つぎ)はシステムテストですね。",
+        "vi": "Vậy tiếp theo là kiểm thử hệ thống, đúng không?"
+      },
+      {
+        "start": 43.34,
+        "end": 44.08,
+        "speaker": "大沢",
+        "ja": "そうです。",
+        "vi": "Đúng vậy."
+      },
+      {
+        "start": 44.76,
+        "end": 48.16,
+        "speaker": "大沢",
+        "ja": "ラジュさんにはストレステストを担当(たんとう)してもらいますから、",
+        "vi": "Tôi sẽ giao anh Raju phụ trách kiểm thử áp lực,"
+      },
+      {
+        "start": 48.64,
+        "end": 51.28,
+        "speaker": "大沢",
+        "ja": "テストデータを今日中(きょうじゅう)に作(つく)っておいてください。",
+        "vi": "nên hãy chuẩn bị dữ liệu kiểm thử trong hôm nay."
+      },
+      {
+        "start": 51.74,
+        "end": 53.76,
+        "speaker": "ラジュ",
+        "ja": "ストレステスト用(よう)のデータですね。",
+        "vi": "Dữ liệu dùng cho kiểm thử áp lực, đúng không ạ?"
+      },
+      {
+        "start": 54.24,
+        "end": 56.78,
+        "speaker": "ラジュ",
+        "ja": "システムテストの仕様書(しようしょ)はありますか。",
+        "vi": "Có tài liệu đặc tả kiểm thử hệ thống không ạ?"
+      },
+      {
+        "start": 57.58,
+        "end": 58.38,
+        "speaker": "大沢",
+        "ja": "これです。",
+        "vi": "Đây này."
+      },
+      {
+        "start": 58.6,
+        "end": 59.58,
+        "speaker": "ラジュ",
+        "ja": "拝見(はいけん)します。",
+        "vi": "Cho tôi xem ạ."
+      }
+    ]
+  },
+  {
+    "id": "tncn-15",
+    "group": "TNCN",
+    "title": "Unit 15 · Phối hợp sửa lỗi",
+    "filename": "U15・モデル会話.mp3",
+    "audio": "/choukai/tncn-15.mp3",
+    "source": "https://drive.google.com/file/d/1yagBltiMGRzp67bvuHOyq1VWyd-EyZzK/view",
+    "note": "Script được chép từ audio và biên tập lại; các đoạn luyện bắt đầu từ nội dung hội thoại.",
+    "cues": [
+      {
+        "start": 9.16,
+        "end": 12.96,
+        "speaker": "Nhân viên",
+        "ja": "大沢(おおさわ)さん、大容量(だいようりょう)テストが全部(ぜんぶ)終(お)わりました。",
+        "vi": "Anh Ōsawa, toàn bộ kiểm thử dung lượng lớn đã xong rồi."
+      },
+      {
+        "start": 13.44,
+        "end": 16.64,
+        "speaker": "大沢",
+        "ja": "お疲(つか)れ様(さま)。バグはありましたか。",
+        "vi": "Vất vả rồi. Có phát hiện lỗi nào không?"
+      },
+      {
+        "start": 16.94,
+        "end": 21.06,
+        "speaker": "Nhân viên",
+        "ja": "はい、三(みっ)つほどありました。これがバグ票(ひょう)です。",
+        "vi": "Vâng, có khoảng ba lỗi. Đây là phiếu ghi lỗi."
+      },
+      {
+        "start": 21.56,
+        "end": 27.64,
+        "speaker": "Nhân viên",
+        "ja": "あの、バグの一(ひと)つは私(わたし)が作(つく)ったモジュールに原因(げんいん)があるかもしれないんです。",
+        "vi": "Ừm, một lỗi có thể bắt nguồn từ mô-đun do tôi viết."
+      },
+      {
+        "start": 27.94,
+        "end": 29.72,
+        "speaker": "大沢",
+        "ja": "じゃあ、デバッグしてください。",
+        "vi": "Vậy hãy tìm và sửa lỗi nhé."
+      },
+      {
+        "start": 30.46,
+        "end": 35.88,
+        "speaker": "Nhân viên",
+        "ja": "あ、でもコードは今(いま)、新山(にいやま)さんがアーカイブからチェックアウトしたままなんですよ。",
+        "vi": "À, nhưng hiện anh/chị Niiyama vẫn đang giữ mã đã check-out từ kho lưu trữ."
+      },
+      {
+        "start": 36.16,
+        "end": 37.12,
+        "speaker": "大沢",
+        "ja": "そうですか。",
+        "vi": "Vậy à."
+      },
+      {
+        "start": 37.08,
+        "end": 41.84,
+        "speaker": "Nhân viên",
+        "ja": "じゃあ、新山(にいやま)さんのデバッグがいつ終(お)わるのか確認(かくにん)してみます。",
+        "vi": "Thế tôi sẽ hỏi xem việc sửa lỗi của anh/chị Niiyama bao giờ xong."
+      },
+      {
+        "start": 41.76,
+        "end": 45.7,
+        "speaker": "大沢",
+        "ja": "よろしく。終(お)わったらバグ票(ひょう)を戻(もど)してください。",
+        "vi": "Nhờ anh/chị nhé. Khi xong hãy trả lại phiếu ghi lỗi."
+      },
+      {
+        "start": 45.96,
+        "end": 48.9,
+        "speaker": "Nhân viên",
+        "ja": "バグ票(ひょう)を戻(もど)すんですね。わかりました。",
+        "vi": "Trả lại phiếu ghi lỗi, đúng không ạ? Tôi hiểu rồi."
+      },
+      {
+        "start": 51.8,
+        "end": 57.0,
+        "speaker": "Nhân viên",
+        "ja": "あの、新山(にいやま)さん、実(じつ)は大容量(だいようりょう)テストが終(お)わったんですが、",
+        "vi": "Anh/chị Niiyama, thật ra kiểm thử dung lượng lớn đã xong,"
+      },
+      {
+        "start": 56.92,
+        "end": 58.86,
+        "speaker": "Nhân viên",
+        "ja": "バグが見(み)つかりまして、",
+        "vi": "nhưng đã phát hiện một lỗi."
+      },
+      {
+        "start": 58.78,
+        "end": 62.76,
+        "speaker": "Nhân viên",
+        "ja": "私(わたし)が作(つく)ったモジュールに原因(げんいん)があるかもしれないんです。",
+        "vi": "Nguyên nhân có thể nằm trong mô-đun do tôi viết."
+      },
+      {
+        "start": 62.68,
+        "end": 66.84,
+        "speaker": "新山",
+        "ja": "そうですか。試験(しけん)項目(こうもく)は全部(ぜんぶ)終(お)わったんですか。",
+        "vi": "Vậy à. Tất cả hạng mục kiểm thử đã hoàn tất chưa?"
+      },
+      {
+        "start": 66.76,
+        "end": 68.42,
+        "speaker": "Nhân viên",
+        "ja": "はい、終(お)わりました。",
+        "vi": "Vâng, đã hoàn tất rồi."
+      },
+      {
+        "start": 69.22,
+        "end": 71.62,
+        "speaker": "新山",
+        "ja": "じゃあ、デバッグしたいっていうことですね。",
+        "vi": "Vậy tức là anh/chị muốn bắt đầu sửa lỗi, đúng không?"
+      },
+      {
+        "start": 71.94,
+        "end": 72.74,
+        "speaker": "Nhân viên",
+        "ja": "そうなんです。",
+        "vi": "Đúng vậy ạ."
+      },
+      {
+        "start": 72.66,
+        "end": 78.7,
+        "speaker": "新山",
+        "ja": "えっと、こちらのデバッグはあと一時間(いちじかん)ぐらいで終(お)わると思(おも)いますから、",
+        "vi": "Ừm, tôi nghĩ phần sửa lỗi của mình sẽ xong sau khoảng một giờ nữa,"
+      },
+      {
+        "start": 78.62,
+        "end": 80.74,
+        "speaker": "新山",
+        "ja": "もうちょっと待(ま)ってもらえますか。",
+        "vi": "anh/chị chờ thêm một chút được không?"
+      },
+      {
+        "start": 80.66,
+        "end": 82.38,
+        "speaker": "Nhân viên",
+        "ja": "あと一時間(いちじかん)ですね。",
+        "vi": "Khoảng một giờ nữa, đúng không ạ?"
+      },
+      {
+        "start": 82.3,
+        "end": 86.74,
+        "speaker": "Nhân viên",
+        "ja": "では、すみませんが、終(お)わったらお知(し)らせいただけませんか。",
+        "vi": "Vậy phiền anh/chị báo cho tôi khi xong được không?"
+      },
+      {
+        "start": 86.66,
+        "end": 87.88,
+        "speaker": "新山",
+        "ja": "わかりました。",
+        "vi": "Tôi hiểu rồi."
+      },
+      {
+        "start": 88.42,
+        "end": 89.36,
+        "speaker": "Nhân viên",
+        "ja": "よろしくお願(ねが)いします。",
+        "vi": "Nhờ anh/chị giúp nhé."
+      }
+    ]
+  },
+  {
+    "id": "tncn-16",
+    "group": "TNCN",
+    "title": "Unit 16 · Chuẩn bị demo cho khách hàng",
+    "filename": "U16・モデル会話.mp3",
+    "audio": "/choukai/tncn-16.mp3",
+    "source": "https://drive.google.com/file/d/1p_Sm2Zi2k_Ylx7c8_uYc220gnOrT3x_D/view",
+    "note": "Script được chép từ audio và biên tập lại; các đoạn luyện bắt đầu từ nội dung hội thoại.",
+    "cues": [
+      {
+        "start": 3.97,
+        "end": 10.61,
+        "speaker": "Đồng nghiệp",
+        "ja": "リーさん、システムテストが無事(ぶじ)に終(お)わりましたよ。来週(らいしゅう)はオペレーションデモです。",
+        "vi": "Anh/chị Lee, kiểm thử hệ thống đã hoàn tất suôn sẻ. Tuần sau sẽ trình diễn vận hành hệ thống."
+      },
+      {
+        "start": 11.57,
+        "end": 14.19,
+        "speaker": "リー",
+        "ja": "はい。私(わたし)はどんなことを担当(たんとう)しますか。",
+        "vi": "Vâng. Tôi sẽ phụ trách phần việc gì?"
+      },
+      {
+        "start": 14.37,
+        "end": 19.19,
+        "speaker": "Đồng nghiệp",
+        "ja": "リーさんには在庫管理(ざいこかんり)のところをユーザーさんに説明(せつめい)してもらいます。",
+        "vi": "Tôi sẽ nhờ anh/chị giải thích phần quản lý tồn kho cho người dùng."
+      },
+      {
+        "start": 19.63,
+        "end": 25.51,
+        "speaker": "リー",
+        "ja": "お客様(きゃくさま)に説明(せつめい)するんですね。説明(せつめい)にはパワーポイントを使(つか)ったりするんですか。",
+        "vi": "Tức là giải thích cho khách hàng, đúng không ạ? Khi giải thích có dùng PowerPoint không?"
+      },
+      {
+        "start": 25.61,
+        "end": 32.37,
+        "speaker": "Đồng nghiệp",
+        "ja": "いや、まずリーさんがデモを見(み)せて、その後(あと)にユーザーさんに体験(たいけん)してもらいます。",
+        "vi": "Không, trước hết anh/chị trình diễn, sau đó để người dùng trực tiếp trải nghiệm."
+      },
+      {
+        "start": 32.89,
+        "end": 35.87,
+        "speaker": "リー",
+        "ja": "でも、システムの移行(いこう)はまだ先(さき)ですよね。",
+        "vi": "Nhưng việc chuyển đổi hệ thống vẫn còn chưa diễn ra ngay, đúng không?"
+      },
+      {
+        "start": 36.21,
+        "end": 37.79,
+        "speaker": "リー",
+        "ja": "マシンはあるんですか。",
+        "vi": "Vậy đã có máy tính chưa ạ?"
+      },
+      {
+        "start": 37.71,
+        "end": 40.41,
+        "speaker": "Đồng nghiệp",
+        "ja": "デモ用(よう)にこちらから持参(じさん)します。",
+        "vi": "Phía mình sẽ mang máy để dùng cho buổi demo."
+      },
+      {
+        "start": 40.99,
+        "end": 43.91,
+        "speaker": "リー",
+        "ja": "じゃあ、そのマシンにインストールしておくんですね。",
+        "vi": "Vậy tôi cần cài đặt sẵn vào chiếc máy đó, đúng không?"
+      },
+      {
+        "start": 44.47,
+        "end": 47.01,
+        "speaker": "リー",
+        "ja": "それから、在庫管理(ざいこかんり)のデモなら、",
+        "vi": "Ngoài ra, nếu demo phần quản lý tồn kho,"
+      },
+      {
+        "start": 46.93,
+        "end": 51.37,
+        "speaker": "リー",
+        "ja": "商品(しょうひん)マスターや倉庫(そうこ)マスターのデータが必要(ひつよう)だと思(おも)うんですが。",
+        "vi": "tôi nghĩ sẽ cần dữ liệu danh mục sản phẩm và danh mục kho hàng."
+      },
+      {
+        "start": 51.29,
+        "end": 56.93,
+        "speaker": "Đồng nghiệp",
+        "ja": "ああ、それはね、今(いま)コンバートとクレンジングをしていますから。",
+        "vi": "À, phần đó hiện đang được chuyển đổi và làm sạch dữ liệu rồi."
+      },
+      {
+        "start": 57.19,
+        "end": 59.37,
+        "speaker": "リー",
+        "ja": "実際(じっさい)のデータが使(つか)えるんですね。",
+        "vi": "Vậy là có thể dùng dữ liệu thực tế, đúng không ạ?"
+      },
+      {
+        "start": 59.29,
+        "end": 60.43,
+        "speaker": "Đồng nghiệp",
+        "ja": "そうです。",
+        "vi": "Đúng vậy."
+      },
+      {
+        "start": 61.01,
+        "end": 64.13,
+        "speaker": "リー",
+        "ja": "実(じつ)は、お客様(きゃくさま)に会(あ)うのは初(はじ)めてなんです。",
+        "vi": "Thật ra đây là lần đầu tôi gặp khách hàng."
+      },
+      {
+        "start": 64.37,
+        "end": 66.13,
+        "speaker": "リー",
+        "ja": "うまく説明(せつめい)できるかな。",
+        "vi": "Không biết tôi có giải thích tốt được không."
+      },
+      {
+        "start": 66.05,
+        "end": 68.81,
+        "speaker": "Đồng nghiệp",
+        "ja": "練習(れんしゅう)しておけば大丈夫(だいじょうぶ)ですよ。",
+        "vi": "Nếu tập trước thì sẽ ổn thôi."
+      },
+      {
+        "start": 69.15,
+        "end": 71.37,
+        "speaker": "Đồng nghiệp",
+        "ja": "心配(しんぱい)なら見(み)てあげましょうか。",
+        "vi": "Nếu lo thì để tôi xem anh/chị tập nhé?"
+      },
+      {
+        "start": 71.69,
+        "end": 75.09,
+        "speaker": "リー",
+        "ja": "すみません。お時間(じかん)のある時(とき)に一度(いちど)お願(ねが)いします。",
+        "vi": "Cảm ơn, khi nào có thời gian xin anh/chị xem giúp tôi một lần."
       }
     ]
   }
