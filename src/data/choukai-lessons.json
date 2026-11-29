@@ -246,7 +246,7 @@
       {
         "start": 63.12,
         "speaker": "Người giới thiệu",
-        "ja": "ぜひ召し上(めしあ)がってみてください",
+        "ja": "ぜひ召(め)し上(めしあ)がってみてください",
         "vi": "Anh nhất định hãy thử nhé.",
         "end": 65.25
       },
@@ -1171,13 +1171,13 @@
         "start": 0.0,
         "end": 4.11,
         "speaker": "Lời giới thiệu",
-        "ja": "ユニット7 モデル会話",
+        "ja": "ユニット7 モデル会話(かいわ)",
         "vi": "Bài hội thoại mẫu Unit 7."
       },
       {
         "start": 8.74,
         "speaker": "Nhân viên",
-        "ja": "大沢さんすみません",
+        "ja": "大沢(おおさわ)さんすみません",
         "vi": "Anh Ōsawa, xin lỗi làm phiền anh.",
         "end": 11.23
       },
@@ -1191,14 +1191,14 @@
       {
         "start": 13.12,
         "speaker": "Nhân viên",
-        "ja": "売上データ処理のモジュールなんですが 単体テストのチェックすべて終わりました",
+        "ja": "売上(うりあげ)データ処理(しょり)のモジュールなんですが 単体(たんたい)テストのチェックすべて終(お)わりました",
         "vi": "Về mô đun xử lý dữ liệu doanh thu, tôi đã hoàn thành toàn bộ hạng mục kiểm tra của phần kiểm thử đơn vị.",
         "end": 19.13
       },
       {
         "start": 19.92,
         "speaker": "Ōsawa",
-        "ja": "ああそうですか お疲れ様でした 予定通りでしたね",
+        "ja": "ああそうですか お疲(つか)れ様(さま)でした 予定(よてい)通(どお)りでしたね",
         "vi": "À, vậy à. Anh vất vả rồi. Đúng tiến độ nhỉ.",
         "end": 24.77
       },
@@ -1212,7 +1212,7 @@
       {
         "start": 27.62,
         "speaker": "Ōsawa",
-        "ja": "じゃあ、結合テスト担当の新山さんに連絡しますから",
+        "ja": "じゃあ、結合(けつごう)テスト担当(たんとう)の新山(にいやま)さんに連絡(れんらく)しますから",
         "vi": "Vậy tôi sẽ liên lạc với anh Niiyama, người phụ trách kiểm thử tích hợp,",
         "end": 31.23
       },
@@ -1226,14 +1226,14 @@
       {
         "start": 35.66,
         "speaker": "Nhân viên",
-        "ja": "え、ClearCaseって何ですか?",
+        "ja": "え、ClearCaseって何(なん)ですか?",
         "vi": "Ơ, ClearCase là gì ạ?",
         "end": 38.35
       },
       {
         "start": 38.7,
         "speaker": "Ōsawa",
-        "ja": "うちで使っているバージョン管理システムです",
+        "ja": "うちで使(つか)っているバージョン管理(かんり)システムです",
         "vi": "Đó là hệ thống quản lý phiên bản chúng tôi đang dùng.",
         "end": 41.71
       },
@@ -1247,35 +1247,35 @@
       {
         "start": 46.46,
         "speaker": "Ōsawa",
-        "ja": "そうです。使い方は新山さんに聞いてください",
+        "ja": "そうです。使(つか)い方(かた)は新山(にいやま)さんに聞(き)いてください",
         "vi": "Đúng vậy. Cách sử dụng thì anh hỏi anh Niiyama nhé.",
         "end": 50.23
       },
       {
         "start": 50.66,
         "speaker": "Nhân viên",
-        "ja": "はい、わかりました。次はどのモジュールを作りますか?",
+        "ja": "はい、わかりました。次(つぎ)はどのモジュールを作(つく)りますか?",
         "vi": "Vâng, tôi hiểu rồi. Tiếp theo tôi sẽ làm mô đun nào?",
         "end": 55.07
       },
       {
         "start": 55.72,
         "speaker": "Ōsawa",
-        "ja": "まず、分析統計処理モジュールを先に作っておいてください",
+        "ja": "まず、分析(ぶんせき)統計処理(とうけいしょり)モジュールを先(さき)に作(つく)っておいてください",
         "vi": "Trước tiên hãy làm mô đun xử lý phân tích thống kê.",
         "end": 59.93
       },
       {
         "start": 60.8,
         "speaker": "Ōsawa",
-        "ja": "このモジュールに売上帳票出力処理モジュールが依存していますので",
+        "ja": "このモジュールに売上(うりあげ)帳票(ちょうひょう)出力処理(しゅつりょくしょり)モジュールが依存(いぞん)していますので",
         "vi": "Vì mô đun xử lý xuất báo cáo doanh thu phụ thuộc vào mô đun này.",
         "end": 66.07
       },
       {
         "start": 66.54,
         "speaker": "Nhân viên",
-        "ja": "わかりました。ではその順番で作ります",
+        "ja": "わかりました。ではその順番(じゅんばん)で作(つく)ります",
         "vi": "Tôi hiểu rồi. Tôi sẽ làm theo thứ tự đó.",
         "end": 70.09
       },
@@ -1300,98 +1300,98 @@
       {
         "start": 0,
         "speaker": "Lời giới thiệu",
-        "ja": "ユニット8 モデル会話",
+        "ja": "ユニット8 モデル会話(かいわ)",
         "vi": "Bài hội thoại mẫu Unit 8.",
         "end": 4.25
       },
       {
         "start": 9.1,
         "speaker": "Quản lý",
-        "ja": "リーさん、進捗状況はどうですか?",
+        "ja": "リーさん、進捗状況(しんちょくじょうきょう)はどうですか?",
         "vi": "Anh Lee, tiến độ thế nào rồi?",
         "end": 12.13
       },
       {
         "start": 12.84,
         "speaker": "Lee",
-        "ja": "えーっと、担当モジュール4つのうち半分は終わっています",
+        "ja": "えーっと、担当(たんとう)モジュール4つのうち半分(はんぶん)は終(お)わっています",
         "vi": "Trong bốn mô đun tôi phụ trách, tôi đã hoàn thành một nửa.",
         "end": 17.53
       },
       {
         "start": 17.72,
         "speaker": "Quản lý",
-        "ja": "そうでしたね。3つ目のモジュールはどうですか?",
+        "ja": "そうでしたね。3つ目(め)のモジュールはどうですか?",
         "vi": "Đúng rồi. Mô đun thứ ba thì sao?",
         "end": 21.47
       },
       {
         "start": 21.92,
         "speaker": "Lee",
-        "ja": "全体のコーディングは終わったんですが、単体テストはまだまだです",
+        "ja": "全体(ぜんたい)のコーディングは終(お)わったんですが、単体(たんたい)テストはまだまだです",
         "vi": "Việc lập trình tổng thể đã xong, nhưng kiểm thử đơn vị vẫn còn nhiều việc.",
         "end": 26.81
       },
       {
         "start": 27.02,
         "speaker": "Quản lý",
-        "ja": "試験項目はどのぐらい終わりましたか?",
+        "ja": "試験(しけん)項目(こうもく)はどのぐらい終(お)わりましたか?",
         "vi": "Khoảng bao nhiêu hạng mục kiểm thử đã hoàn thành?",
         "end": 29.87
       },
       {
         "start": 30.24,
         "speaker": "Lee",
-        "ja": "だいたい3割ぐらいです",
+        "ja": "だいたい3割(わり)ぐらいです",
         "vi": "Khoảng 30%.",
         "end": 32.35
       },
       {
         "start": 32.36,
         "speaker": "Quản lý",
-        "ja": "じゃあ実装段階は予定通りに終われそうですね",
+        "ja": "じゃあ実装(じっそう)段階(だんかい)は予定(よてい)通(どお)りに終(お)われそうですね",
         "vi": "Vậy có vẻ giai đoạn triển khai sẽ kết thúc đúng kế hoạch.",
         "end": 36.07
       },
       {
         "start": 36.9,
         "speaker": "Lee",
-        "ja": "そうですね今のところ大きなバグも出ていないので何とか間に合うと思います",
+        "ja": "そうですね今(いま)のところ大(おお)きなバグも出(で)ていないので何(なん)とか間(あい)に合(あ)うと思(おも)います",
         "vi": "Vâng, đến giờ cũng chưa có lỗi lớn nên tôi nghĩ sẽ kịp.",
         "end": 42.99
       },
       {
         "start": 43.38,
         "speaker": "Quản lý",
-        "ja": "いいですねその調子で頑張ってください",
+        "ja": "いいですねその調子(ちょうし)で頑張(がんば)ってください",
         "vi": "Tốt lắm, cứ tiếp tục cố gắng nhé.",
         "end": 46.21
       },
       {
         "start": 46.96,
         "speaker": "Quản lý",
-        "ja": "何か困っていることはありますか",
+        "ja": "何(なに)か困(こま)っていることはありますか",
         "vi": "Có điều gì đang gây khó khăn không?",
         "end": 49.43
       },
       {
         "start": 50.08,
         "speaker": "Lee",
-        "ja": "実はエクリプスに新しいプラグインを入れたら時々落ちるようになってしまいました",
+        "ja": "実(じつ)はエクリプスに新(あたら)しいプラグインを入(い)れたら時々(ときどき)落(お)ちるようになってしまいました",
         "vi": "Thực ra sau khi cài một plugin mới vào Eclipse, phần mềm thỉnh thoảng bị sập.",
         "end": 56.35
       },
       {
         "start": 56.76,
         "speaker": "Lee",
-        "ja": "こういう状況が続くようでしたら外してみます",
+        "ja": "こういう状況(じょうきょう)が続(つづ)くようでしたら外(はず)してみます",
         "vi": "Nếu tình trạng này tiếp diễn, tôi sẽ thử gỡ plugin đó.",
         "end": 60.13
       },
       {
         "start": 61.04,
         "speaker": "Quản lý",
-        "ja": "そうですか。もしスケジュールに影響しそうだと思ったら、遅れが出る前に教えてくださいね",
+        "ja": "そうですか。もしスケジュールに影響(えいきょう)しそうだと思(おも)ったら、遅(おく)れが出(で)る前(まえ)に教(おし)えてくださいね",
         "vi": "Vậy à. Nếu thấy việc này có thể ảnh hưởng lịch trình, hãy báo cho tôi trước khi bị chậm tiến độ nhé.",
         "end": 68.97
       },
@@ -1416,7 +1416,7 @@
       {
         "start": 0,
         "speaker": "Lời giới thiệu",
-        "ja": "ユニット9 モデル会話",
+        "ja": "ユニット9 モデル会話(かいわ)",
         "vi": "Bài hội thoại mẫu Unit 9.",
         "end": 4.33
       },
@@ -1430,49 +1430,49 @@
       {
         "start": 12.06,
         "speaker": "Quản lý",
-        "ja": "はい、何でしょうか?",
+        "ja": "はい、何(なん)でしょうか?",
         "vi": "Vâng, chuyện gì vậy?",
         "end": 13.73
       },
       {
         "start": 14.24,
         "speaker": "Lee",
-        "ja": "実は申し訳ありませんが、今のままでは予定に遅れそうなんです。",
+        "ja": "実(じつ)は申(もう)し訳(わけ)ありませんが、今(いま)のままでは予定(よてい)に遅(おく)れそうなんです。",
         "vi": "Thật ngại, nhưng nếu cứ như hiện tại thì tôi sẽ trễ kế hoạch.",
         "end": 19.47
       },
       {
         "start": 20.04,
         "speaker": "Quản lý",
-        "ja": "原因は何ですか?",
+        "ja": "原因(げんいん)は何(なん)ですか?",
         "vi": "Nguyên nhân là gì?",
         "end": 21.49
       },
       {
         "start": 22.14,
         "speaker": "Lee",
-        "ja": "依存先のモジュールがまだ上がってこないんです。",
+        "ja": "依存(いぞん)先(さき)のモジュールがまだ上(あ)がってこないんです。",
         "vi": "Mô đun mà phần việc này phụ thuộc vào vẫn chưa được bàn giao.",
         "end": 25.27
       },
       {
         "start": 25.42,
         "speaker": "Quản lý",
-        "ja": "ああ、それは困りましたね。では増員しましょう。どんな人員が必要ですか?",
+        "ja": "ああ、それは困(こま)りましたね。では増員(ぞういん)しましょう。どんな人員(じんいん)が必要(ひつよう)ですか?",
         "vi": "À, vậy thì khó rồi. Chúng ta sẽ tăng người. Anh cần người hỗ trợ việc gì?",
         "end": 31.31
       },
       {
         "start": 31.88,
         "speaker": "Lee",
-        "ja": "スタブとテストデータだけでも作ってくれる人がいたら助かります",
+        "ja": "スタブとテストデータだけでも作(つく)ってくれる人(ひと)がいたら助(たす)かります",
         "vi": "Nếu có người làm giúp dù chỉ phần stub và dữ liệu kiểm thử thì tốt quá.",
         "end": 36.27
       },
       {
         "start": 36.7,
         "speaker": "Lee",
-        "ja": "コーディングは私一人でやるしかありませんので",
+        "ja": "コーディングは私一人(わたしひとり)でやるしかありませんので",
         "vi": "Còn lập trình thì tôi chỉ có thể tự làm.",
         "end": 40.13
       },
@@ -1493,63 +1493,63 @@
       {
         "start": 43.96,
         "speaker": "Quản lý",
-        "ja": "この2つがあれば予定通りに終わりそうですか",
+        "ja": "この2つがあれば予定(よてい)通(どお)りに終(お)わりそうですか",
         "vi": "Nếu có hai thứ đó thì anh có thể hoàn thành đúng kế hoạch không?",
         "end": 47.03
       },
       {
         "start": 47.68,
         "speaker": "Lee",
-        "ja": "はい、なんとか終わると思います",
+        "ja": "はい、なんとか終(お)わると思(おも)います",
         "vi": "Vâng, tôi nghĩ sẽ xoay xở hoàn thành được.",
         "end": 49.49
       },
       {
         "start": 50.42,
         "speaker": "Quản lý",
-        "ja": "ではスタブは簡単な仕様だったら私が作りましょう",
+        "ja": "ではスタブは簡単(かんたん)な仕様(しよう)だったら私(わたし)が作(つく)りましょう",
         "vi": "Vậy nếu stub có đặc tả đơn giản thì tôi sẽ làm.",
         "end": 53.87
       },
       {
         "start": 54.4,
         "speaker": "Quản lý",
-        "ja": "気分転換にいいしね",
+        "ja": "気分転換(きぶんてんかん)にいいしね",
         "vi": "Làm việc đó cũng giúp tôi đổi không khí.",
         "end": 55.91
       },
       {
         "start": 56.2,
         "speaker": "Quản lý",
-        "ja": "テストデータは誰かに頼んでみます",
+        "ja": "テストデータは誰(だれ)かに頼(たの)んでみます",
         "vi": "Tôi sẽ nhờ ai đó làm dữ liệu kiểm thử.",
         "end": 58.31
       },
       {
         "start": 58.24,
         "speaker": "Lee",
-        "ja": "すみません、すごく助かります",
+        "ja": "すみません、すごく助(たす)かります",
         "vi": "Cảm ơn anh, giúp tôi nhiều lắm.",
         "end": 60.89
       },
       {
         "start": 61.62,
         "speaker": "Quản lý",
-        "ja": "まあ、この遅れはリーさんのせいじゃないから心配しないで",
+        "ja": "まあ、この遅(おく)れはリーさんのせいじゃないから心配(しんぱい)しないで",
         "vi": "Sự chậm trễ này không phải lỗi của anh Lee, nên đừng lo.",
         "end": 65.07
       },
       {
         "start": 65.68,
         "speaker": "Quản lý",
-        "ja": "じゃあ、スタブとテストデータのことは昼食後に連絡しますので",
+        "ja": "じゃあ、スタブとテストデータのことは昼食後(ちゅうしょくご)に連絡(れんらく)しますので",
         "vi": "Sau bữa trưa tôi sẽ liên lạc về việc stub và dữ liệu kiểm thử.",
         "end": 70.03
       },
       {
         "start": 70.76,
         "speaker": "Lee",
-        "ja": "ありがとうございます。よろしくお願いします",
+        "ja": "ありがとうございます。よろしくお願(ねが)いします",
         "vi": "Cảm ơn anh. Mong anh giúp đỡ.",
         "end": 73.17
       }
@@ -1567,14 +1567,14 @@
       {
         "start": 0,
         "speaker": "Lời giới thiệu",
-        "ja": "ユニット10 モデル会話",
+        "ja": "ユニット10 モデル会話(かいわ)",
         "vi": "Bài hội thoại mẫu Unit 10.",
         "end": 4.39
       },
       {
         "start": 9.0,
         "speaker": "Lee",
-        "ja": "大沢さんすみません",
+        "ja": "大沢(おおさわ)さんすみません",
         "vi": "Anh Ōsawa, xin lỗi làm phiền anh.",
         "end": 11.31
       },
@@ -1588,28 +1588,28 @@
       {
         "start": 13.06,
         "speaker": "Lee",
-        "ja": "私が担当していた4つのモジュールですがすべて単体テストが終わりました",
+        "ja": "私(わたし)が担当(たんとう)していた4つのモジュールですがすべて単体(たんたい)テストが終(お)わりました",
         "vi": "Cả bốn mô đun tôi phụ trách đã hoàn thành kiểm thử đơn vị.",
         "end": 18.65
       },
       {
         "start": 18.96,
         "speaker": "Ōsawa",
-        "ja": "お疲れ様でした早かったですね",
+        "ja": "お疲(つか)れ様(さま)でした早(はや)かったですね",
         "vi": "Anh vất vả rồi. Nhanh nhỉ.",
         "end": 22.23
       },
       {
         "start": 23.0,
         "speaker": "Ōsawa",
-        "ja": "えーとリーさんの担当はどこでしたっけ",
+        "ja": "えーとリーさんの担当(たんとう)はどこでしたっけ",
         "vi": "À, anh Lee phụ trách phần nào ấy nhỉ?",
         "end": 26.67
       },
       {
         "start": 26.82,
         "speaker": "Lee",
-        "ja": "店舗情報管理です",
+        "ja": "店舗(てんぽ)情報管理(じょうほうかんり)です",
         "vi": "Quản lý thông tin cửa hàng ạ.",
         "end": 28.65
       },
@@ -1623,7 +1623,7 @@
       {
         "start": 30.24,
         "speaker": "Ōsawa",
-        "ja": "ではテスト結果報告書とバグ表の提出をお願いします",
+        "ja": "ではテスト結果報告書(けっかほうこくしょ)とバグ表(ひょう)の提出(ていしゅつ)をお願(ねが)いします",
         "vi": "Vậy hãy nộp báo cáo kết quả kiểm thử và bảng lỗi.",
         "end": 34.95
       },
@@ -1637,63 +1637,63 @@
       {
         "start": 37.46,
         "speaker": "Ōsawa",
-        "ja": "それからラジュさんがちょっと遅れているので彼の担当を手伝ってください",
+        "ja": "それからラジュさんがちょっと遅(おく)れているので彼(かれ)の担当(たんとう)を手伝(てつだ)ってください",
         "vi": "Ngoài ra, anh Raju đang hơi chậm nên hãy hỗ trợ phần anh ấy phụ trách.",
         "end": 42.71
       },
       {
         "start": 43.02,
         "speaker": "Lee",
-        "ja": "わかりましたラジュさんの担当はどこですか",
+        "ja": "わかりましたラジュさんの担当(たんとう)はどこですか",
         "vi": "Tôi hiểu rồi. Anh Raju phụ trách phần nào?",
         "end": 46.83
       },
       {
         "start": 47.14,
         "speaker": "Ōsawa",
-        "ja": "仕入れ管理機能です",
+        "ja": "仕入(しい)れ管理機能(かんりきのう)です",
         "vi": "Chức năng quản lý nhập hàng.",
         "end": 48.67
       },
       {
         "start": 49.18,
         "speaker": "Ōsawa",
-        "ja": "仕入れマスター処理はラジュさんが終わらせますから",
+        "ja": "仕入(しい)れマスター処理(しょり)はラジュさんが終(お)わらせますから",
         "vi": "Anh Raju sẽ hoàn tất phần xử lý dữ liệu danh mục nhập hàng,",
         "end": 52.27
       },
       {
         "start": 52.28,
         "speaker": "Ōsawa",
-        "ja": "発注データ処理の方をお願いします",
+        "ja": "発注(はっちゅう)データ処理(しょり)の方(ほう)をお願(ねが)いします",
         "vi": "nên anh hãy làm phần xử lý dữ liệu đặt hàng.",
         "end": 54.55
       },
       {
         "start": 55.4,
         "speaker": "Lee",
-        "ja": "仕入れ管理機能の発注データ処理のモジュールですね",
+        "ja": "仕入(しい)れ管理機能(かんりきのう)の発注(はっちゅう)データ処理(しょり)のモジュールですね",
         "vi": "Mô đun xử lý dữ liệu đặt hàng trong chức năng quản lý nhập hàng nhỉ.",
         "end": 59.09
       },
       {
         "start": 59.64,
         "speaker": "Lee",
-        "ja": "詳細設計書をいただけますか",
+        "ja": "詳細設計書(しょうさいせっけいしょ)をいただけますか",
         "vi": "Cho tôi xin bản thiết kế chi tiết được không ạ?",
         "end": 61.93
       },
       {
         "start": 62.28,
         "speaker": "Ōsawa",
-        "ja": "ちょっと手元にないので",
+        "ja": "ちょっと手元(てもと)にないので",
         "vi": "Tôi không có sẵn ở đây,",
         "end": 64.09
       },
       {
         "start": 64.02,
         "speaker": "Ōsawa",
-        "ja": "ラジュさんが持っているのを自分でコピーしてください",
+        "ja": "ラジュさんが持(も)っているのを自分(じぶん)でコピーしてください",
         "vi": "nên anh hãy tự sao chép bản anh Raju đang giữ.",
         "end": 67.63
       },

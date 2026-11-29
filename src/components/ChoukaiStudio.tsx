@@ -5,6 +5,7 @@ import Link from "next/link";
 import { ArrowLeft, ArrowRight, Check, ChevronRight, Headphones, Keyboard, Pause, Play, Repeat2, RotateCcw, Settings2, SkipBack, SkipForward, Volume2 } from "lucide-react";
 import rawLessons from "@/data/choukai-lessons.json";
 import { compareJapanese, plainJapanese, type Cue, type Lesson, type DiffPart } from "@/lib/choukai";
+import { useFuriganaVisibility } from "@/components/GlobalFuriganaShortcut";
 
 const lessons = rawLessons as Lesson[];
 const groupLabels: Record<string, string> = { TNCS: "TNCS · Giao tiếp", TNCN: "TNCN · Công việc" };
@@ -36,7 +37,7 @@ function DiffLine({ parts }: { parts: DiffPart[] }) {
 export function ChoukaiStudio() {
   const [lessonId, setLessonId] = useState(lessons[0].id);
   const [mode, setMode] = useState<Mode>("listen");
-  const [furigana, setFurigana] = useState(true);
+  const [furigana, setFurigana] = useFuriganaVisibility();
   const [translation, setTranslation] = useState(true);
   const [speed, setSpeed] = useState(1);
   const [position, setPosition] = useState(0);
@@ -229,7 +230,7 @@ export function ChoukaiStudio() {
           <div className="choukai-mode-tabs" role="tablist" aria-label="Chế độ học"><button type="button" role="tab" aria-selected={mode === "listen"} className={mode === "listen" ? "is-active" : ""} onClick={() => changeMode("listen")}><Headphones size={18} /> Nghe & theo dõi</button><button type="button" role="tab" aria-selected={mode === "dictation"} className={mode === "dictation" ? "is-active" : ""} onClick={() => changeMode("dictation")}><Keyboard size={18} /> Nghe & gõ lại</button></div>
 
           {mode === "listen" ? <section className="choukai-script" aria-label="Script đồng bộ"><div className="choukai-section-head"><div><span className="choukai-kicker">SCRIPT ĐỒNG BỘ</span><h2>Đoạn hội thoại</h2></div><div className="choukai-toggles"><button type="button" aria-pressed={furigana} onClick={() => setFurigana(!furigana)} className={furigana ? "is-on" : ""}>振 Furigana</button><button type="button" aria-pressed={translation} onClick={() => setTranslation(!translation)} className={translation ? "is-on" : ""}>Việt Song ngữ</button><button type="button" aria-pressed={repeat} onClick={() => { setRepeatIndex(nearestIndex); setRepeat(!repeat); }} className={repeat ? "is-on" : ""} title="Lặp câu hiện tại"><Repeat2 size={15} /> Lặp câu</button></div></div>
-            {lesson.note && <p className="choukai-note">{lesson.note}</p>}
+            {lesson.note && <div key={lesson.id} className="choukai-note-container"><div><p className="choukai-note">{lesson.note}</p></div></div>}
             <div ref={cuesViewport} className="choukai-cues">{lesson.cues.map((item, index) => <button key={index} ref={index === activeIndex ? activeRow : undefined} type="button" className={`choukai-cue ${index === activeIndex ? "is-current" : ""}`} onClick={() => { setRepeatIndex(index); seek(item.start); void play(); }}><span className="choukai-cue-time">{clock(item.start)}{index === activeIndex && playing ? <span className="choukai-sound-dot" /> : null}</span><span className="choukai-cue-content"><small>{item.speaker}</small><span className="choukai-ja" lang="ja"><Japanese text={item.ja} furigana={furigana} /></span>{translation && <span className="choukai-vi">{item.vi}</span>}</span></button>)}</div>
           </section> : <section className="choukai-dictation" aria-label="Luyện gõ từng câu"><div className="choukai-section-head"><div><span className="choukai-kicker">LUYỆN NGHE CHỦ ĐỘNG</span><h2>Nghe và gõ lại</h2></div><span className="choukai-dictation-count">{dictationIndex + 1} / {lesson.cues.length}</span></div>
             <div className="choukai-dictation-progress"><span style={{ width: `${done.length / lesson.cues.length * 100}%` }} /></div><p className="choukai-dictation-hint">Audio tự dừng sau khi câu kết thúc. Gõ tiếng Nhật bạn nghe được rồi nhấn Enter để kiểm tra; nếu đúng, nhấn Enter thêm lần nữa để sang câu tiếp theo. Dấu câu và khoảng trắng không tính vào điểm.</p>
