@@ -1,10 +1,10 @@
 "use client";
 
-import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { Fragment, useCallback, useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import { ArrowLeft, ArrowRight, Check, ChevronRight, Headphones, Keyboard, Pause, Play, Repeat2, RotateCcw, Settings2, SkipBack, SkipForward, Volume2 } from "lucide-react";
 import rawLessons from "@/data/choukai-lessons.json";
-import { compareJapanese, plainJapanese, type Cue, type Lesson, type DiffPart } from "@/lib/choukai";
+import { compareJapanese, japaneseSegments, plainJapanese, type Lesson, type Correction } from "@/lib/choukai";
 import { useFuriganaVisibility } from "@/components/GlobalFuriganaShortcut";
 
 const lessons = rawLessons as Lesson[];
@@ -23,15 +23,19 @@ function clock(seconds: number) {
 
 function Japanese({ text, furigana }: { text: string; furigana: boolean }) {
   if (!furigana) return <>{plainJapanese(text)}</>;
-  const pieces = text.split(/([一-龯々ヶヵ]+\([ぁ-んァ-ンー]+\))/g);
-  return <>{pieces.map((piece, index) => {
-    const match = /^([一-龯々ヶヵ]+)\(([ぁ-んァ-ンー]+)\)$/.exec(piece);
-    return match ? <ruby key={index}>{match[1]}<rt>{match[2]}</rt></ruby> : <span key={index}>{piece}</span>;
-  })}</>;
+  return <>{japaneseSegments(text).map(({ text, reading }, index) =>
+    reading ? <ruby key={index}>{text}<rt>{reading}</rt></ruby> : <Fragment key={index}>{text}</Fragment>
+  )}</>;
 }
 
-function DiffLine({ parts }: { parts: DiffPart[] }) {
-  return <span className="choukai-diff-line">{parts.map((part, index) => <span key={index} className={`choukai-diff-${part.kind}`}>{part.value}</span>)}</span>;
+function Highlights({ text, corrections }: { text: string; corrections: Correction[] }) {
+  let offset = 0;
+  const parts = corrections.map(({ kind, start, end }, index) => {
+    const before = text.slice(offset, start);
+    offset = end;
+    return <Fragment key={index}>{before}<span className={`choukai-mark-${kind}`}>{text.slice(start, end)}</span></Fragment>;
+  });
+  return <>{parts}{text.slice(offset)}{text.endsWith("\n") && "\n"}</>;
 }
 
 export function ChoukaiStudio() {
@@ -55,9 +59,33 @@ export function ChoukaiStudio() {
   const cuesViewport = useRef<HTMLDivElement>(null);
   const activeRow = useRef<HTMLButtonElement>(null);
   const input = useRef<HTMLTextAreaElement>(null);
+  const highlights = useRef<HTMLDivElement>(null);
   const lesson = lessons.find(item => item.id === lessonId) || lessons[0];
   const cue = lesson.cues[dictationIndex];
   const cueEnd = cue.end;
+  // After the first check, keep the remaining hints aligned while editing.
+  // Only an explicit submission can record progress or advance to the next cue.
+  const feedback = useMemo(() => {
+    if (result) return result;
+    return attempts && typed.trim() ? compareJapanese(typed, cue.ja) : null;
+  }, [result, attempts, typed, cue.ja]);
+
+  function syncHighlights() {
+    if (highlights.current && input.current) {
+      highlights.current.scrollTop = input.current.scrollTop;
+      highlights.current.scrollLeft = input.current.scrollLeft;
+    }
+  }
+
+  useEffect(syncHighlights, [feedback]);
+
+  function selectCorrection({ start, end }: Correction) {
+    const field = input.current;
+    if (!field) return;
+    field.focus();
+    field.setSelectionRange(start, end);
+  }
+
   const activeIndex = useMemo(() => {
     for (let i = lesson.cues.length - 1; i >= 0; i--) {
       if (position >= lesson.cues[i].start && position < lesson.cues[i].end) return i;
@@ -138,11 +166,17 @@ export function ChoukaiStudio() {
         localStorage.setItem("choukai-progress-v2", JSON.stringify(updated));
         return updated;
       });
+    } else {
+      replayCue();
     }
     window.setTimeout(() => input.current?.focus(), 0);
   }
 
-  function retry() { setResult(null); seek(cue.start); void play(); input.current?.focus(); }
+  function retry() {
+    setResult(null);
+    replayCue();
+    input.current?.focus();
+  }
 
   useEffect(() => {
     if (mode !== "dictation" || !playing) return;
@@ -233,11 +267,86 @@ export function ChoukaiStudio() {
             {lesson.note && <div key={lesson.id} className="choukai-note-container"><div><p className="choukai-note">{lesson.note}</p></div></div>}
             <div ref={cuesViewport} className="choukai-cues">{lesson.cues.map((item, index) => <button key={index} ref={index === activeIndex ? activeRow : undefined} type="button" className={`choukai-cue ${index === activeIndex ? "is-current" : ""}`} onClick={() => { setRepeatIndex(index); seek(item.start); void play(); }}><span className="choukai-cue-time">{clock(item.start)}{index === activeIndex && playing ? <span className="choukai-sound-dot" /> : null}</span><span className="choukai-cue-content"><small>{item.speaker}</small><span className="choukai-ja" lang="ja"><Japanese text={item.ja} furigana={furigana} /></span>{translation && <span className="choukai-vi">{item.vi}</span>}</span></button>)}</div>
           </section> : <section className="choukai-dictation" aria-label="Luyện gõ từng câu"><div className="choukai-section-head"><div><span className="choukai-kicker">LUYỆN NGHE CHỦ ĐỘNG</span><h2>Nghe và gõ lại</h2></div><span className="choukai-dictation-count">{dictationIndex + 1} / {lesson.cues.length}</span></div>
-            <div className="choukai-dictation-progress"><span style={{ width: `${done.length / lesson.cues.length * 100}%` }} /></div><p className="choukai-dictation-hint">Audio tự dừng sau khi câu kết thúc. Gõ tiếng Nhật bạn nghe được rồi nhấn Enter để kiểm tra; nếu đúng, nhấn Enter thêm lần nữa để sang câu tiếp theo. Dấu câu và khoảng trắng không tính vào điểm.</p>
+            <div className="choukai-dictation-progress"><span style={{ width: `${done.length / lesson.cues.length * 100}%` }} /></div>
+            <p className="choukai-dictation-hint">
+              Có thể gõ xen kẽ kanji và kana, bỏ qua dấu câu, khoảng trắng và tiếng đệm như えっと.
+              Nhấn Enter để kiểm tra. Nếu sai, câu sẽ tự phát lại. Nếu đúng, nhấn Enter lần nữa để sang câu tiếp theo.
+            </p>
             <div className="choukai-prompt"><div className="choukai-prompt-top"><span><span className="choukai-prompt-number">{String(dictationIndex + 1).padStart(2, "0")}</span> {cue.speaker} · {clock(cue.start)}–{clock(cueEnd)}</span>{done.includes(dictationIndex) && <span className="choukai-done"><Check size={14} /> Đã đúng</span>}</div><div className="choukai-prompt-main"><button type="button" className="choukai-replay" onClick={replayCue} aria-label="Nghe lại câu"><Volume2 size={21} /> Nghe câu này</button><span>Alt + R để nghe lại khi đang gõ</span></div></div>
-            <label className="choukai-input-label" htmlFor="choukai-answer">Bạn nghe được gì?</label><textarea id="choukai-answer" ref={input} lang="ja" value={typed} onChange={event => { setTyped(event.target.value); if (result) setResult(null); }} onKeyDown={event => { if (event.key === "Enter" && !event.shiftKey && !event.nativeEvent.isComposing) { event.preventDefault(); if (result) { if (result.correct && dictationIndex < lesson.cues.length - 1) selectCue(dictationIndex + 1); else if (!result.correct) retry(); } else submit(); } }} placeholder="Gõ câu tiếng Nhật ở đây…" spellCheck={false} rows={3} />
+            <label className="choukai-input-label" htmlFor="choukai-answer">Bạn nghe được gì?</label>
+            <div className="choukai-editor">
+              <div className="choukai-writing">
+                <div ref={highlights} className="choukai-highlights" aria-hidden="true" lang="ja">
+                  {feedback && <Highlights text={typed} corrections={feedback.corrections} />}
+                </div>
+                <textarea
+                  id="choukai-answer"
+                  ref={input}
+                  lang="ja"
+                  value={typed}
+                  onScroll={syncHighlights}
+                  onChange={event => {
+                    setTyped(event.target.value);
+                    if (result) setResult(null);
+                  }}
+                  onKeyDown={event => {
+                    if (event.key !== "Enter" || event.shiftKey || event.nativeEvent.isComposing || event.keyCode === 229) return;
+                    event.preventDefault();
+                    if (event.repeat) return;
+                    if (!result) submit();
+                    else if (!result.correct) retry();
+                    else if (dictationIndex < lesson.cues.length - 1) selectCue(dictationIndex + 1);
+                  }}
+                  aria-describedby={feedback?.corrections.length ? "choukai-corrections" : undefined}
+                  placeholder="Gõ câu tiếng Nhật ở đây…"
+                  spellCheck={false}
+                  maxLength={512}
+                  rows={3}
+                />
+              </div>
+              {!!feedback?.corrections.length && (
+                <div className="choukai-corrections" id="choukai-corrections">
+                  {feedback.corrections.map((item, index) => {
+                    const count = Array.from(item.kind === "missing" ? item.expected : typed.slice(item.start, item.end)).length;
+                    const label = { missing: "Thiếu", extra: "Thừa", wrong: "Sai" }[item.kind];
+                    return (
+                      <button
+                        type="button"
+                        key={index}
+                        className={`choukai-fix-${item.kind}`}
+                        onClick={() => selectCorrection(item)}
+                        title="Đến vị trí cần sửa"
+                      >
+                        {label} {count} ký tự
+                      </button>
+                    );
+                  })}
+                </div>
+              )}
+            </div>
             <div className="choukai-answer-actions"><button type="button" className="choukai-secondary" onClick={retry}><RotateCcw size={16} /> Nghe lại và sửa</button><button type="button" className="choukai-primary" disabled={!typed.trim() || !!result} onClick={submit}>Kiểm tra <span>Enter</span><ArrowRight size={17} /></button></div>
-            {result && <div className="choukai-result" role="status"><div className="choukai-result-heading"><strong>{result.correct ? "Chính xác!" : result.score >= 75 ? "Rất gần rồi" : "Hãy nghe lại và thử tiếp"}</strong><span className={result.correct ? "is-perfect" : ""}>{result.score}%</span></div><p>Lần thử {attempts} · So sánh theo từng ký tự; màu cam là phần cần sửa, dấu câu không tính.</p><div className="choukai-comparison"><div><small>BẠN ĐÃ GÕ</small><DiffLine parts={result.inputParts} /></div><div><small>ĐÁP ÁN</small><DiffLine parts={result.answerParts} /></div></div><p className="choukai-result-vi">Nghĩa: {cue.vi}</p><div className="choukai-result-bottom"><span>{result.correct ? dictationIndex === lesson.cues.length - 1 ? "Bạn đã hoàn thành bài nghe này." : "Đúng rồi! Nhấn Enter thêm lần nữa khi sẵn sàng sang câu tiếp theo." : "Bạn có thể nghe lại, sửa và kiểm tra thêm lần nữa."}</span><button type="button" onClick={() => selectCue(dictationIndex + 1)} disabled={dictationIndex === lesson.cues.length - 1}>Câu tiếp theo <ArrowRight size={16} /></button></div></div>}
+            {result && (
+              <div className="choukai-result" role="status">
+                <div className="choukai-result-heading">
+                  <strong>{result.correct ? "Chính xác!" : result.score >= 75 ? "Rất gần rồi" : "Hãy nghe lại và thử tiếp"}</strong>
+                  <span className={result.correct ? "is-perfect" : ""}>{result.score}%</span>
+                </div>
+                <p>Lần thử {attempts}{!result.correct && " · Chọn từng lỗi để đến chỗ cần sửa."}</p>
+                <details className="choukai-solution">
+                  <summary><span>Xem đáp án</span><span>Ẩn đáp án</span></summary>
+                  <div className="choukai-ja" lang="ja"><Japanese text={cue.ja} furigana={furigana} /></div>
+                  <p className="choukai-result-vi">Nghĩa: {cue.vi}</p>
+                </details>
+                <div className="choukai-result-bottom">
+                  <span>{result.correct && (dictationIndex === lesson.cues.length - 1
+                    ? "Đây là câu cuối của bài nghe."
+                    : "Nhấn Enter để sang câu tiếp theo.")}</span>
+                  <button type="button" onClick={() => selectCue(dictationIndex + 1)} disabled={dictationIndex === lesson.cues.length - 1}>
+                    Câu tiếp theo <ArrowRight size={16} />
+                  </button>
+                </div>
+              </div>
+            )}
             <div className="choukai-dictation-nav"><button type="button" onClick={() => selectCue(dictationIndex - 1, false)} disabled={dictationIndex === 0}><ArrowLeft size={16} /> Câu trước</button><span>{done.length}/{lesson.cues.length} câu đúng</span><button type="button" onClick={() => selectCue(dictationIndex + 1, false)} disabled={dictationIndex === lesson.cues.length - 1}>Câu sau <ArrowRight size={16} /></button></div>
           </section>}
           <div className="choukai-source"><Settings2 size={15} /> Mốc thời gian được căn theo audio; nội dung đã hiệu chỉnh từ script gốc. <a href={lesson.source} target="_blank" rel="noreferrer">Xem tài liệu gốc ↗</a></div>
