@@ -19,6 +19,25 @@
 .dark .choukai-page{background:#17231d;color:#e8f0e8}.dark .choukai-library,.dark .choukai-script,.dark .choukai-dictation{background:#203127;border-color:#385342}.dark .choukai-lesson,.dark .choukai-cue{color:#e8f0e8}.dark .choukai-cue,.dark .choukai-toggles button,.dark .choukai-editor{background:#243b2c;border-color:#3b5541;color:#e8f0e8}.dark .choukai-lesson.is-active,.dark .choukai-cue.is-current,.dark .choukai-prompt,.dark .choukai-result{background:#2e4836}.dark .choukai-mode-tabs{background:#283b2e}.dark .choukai-mode-tabs button.is-active{background:#3b5843;color:#e8f0e8}
 .choukai-cues{overscroll-behavior:contain;padding-bottom:500px}
 
+.choukai-input-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+  margin-bottom: 10px;
+}
+.choukai-input-heading .choukai-input-label { margin: 0; }
+.choukai-live-hints {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 28px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.choukai-live-hints input { accent-color: #2e6849; cursor: pointer; }
 .choukai-editor {
   --wrong: #9a500a;
   --wrong-bg: #ffebc4;

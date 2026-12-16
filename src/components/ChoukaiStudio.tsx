@@ -8,6 +8,7 @@ import { compareJapanese, japaneseSegments, plainJapanese, type Lesson, type Cor
 import { useFuriganaVisibility } from "@/components/GlobalFuriganaShortcut";
 
 const lessons = rawLessons as Lesson[];
+const liveHintsKey = "choukai-live-hints";
 const groupLabels: Record<string, string> = { TNCS: "TNCS · Giao tiếp", TNCN: "TNCN · Công việc" };
 const lessonGroups = Array.from(new Set(lessons.map(item => item.group)));
 type Mode = "listen" | "dictation";
@@ -54,6 +55,7 @@ export function ChoukaiStudio() {
   const [typed, setTyped] = useState("");
   const [result, setResult] = useState<Result | null>(null);
   const [attempts, setAttempts] = useState(0);
+  const [liveHints, setLiveHints] = useState(false);
   const [completed, setCompleted] = useState<Record<string, number[]>>({});
   const audio = useRef<HTMLAudioElement>(null);
   const cuesViewport = useRef<HTMLDivElement>(null);
@@ -63,12 +65,12 @@ export function ChoukaiStudio() {
   const lesson = lessons.find(item => item.id === lessonId) || lessons[0];
   const cue = lesson.cues[dictationIndex];
   const cueEnd = cue.end;
-  // After the first check, keep the remaining hints aligned while editing.
-  // Only an explicit submission can record progress or advance to the next cue.
+  // Optional hints start after the first submission and never record a score.
   const feedback = useMemo(() => {
     if (result) return result;
-    return attempts && typed.trim() ? compareJapanese(typed, cue.ja) : null;
-  }, [result, attempts, typed, cue.ja]);
+    if (!liveHints || !attempts || !typed.trim()) return null;
+    return compareJapanese(typed, cue.ja);
+  }, [result, liveHints, attempts, typed, cue.ja]);
 
   function syncHighlights() {
     if (highlights.current && input.current) {
@@ -100,7 +102,13 @@ export function ChoukaiStudio() {
 
   useEffect(() => {
     try { setCompleted(JSON.parse(localStorage.getItem("choukai-progress-v2") || "{}")); } catch { /* fresh start */ }
+    try { setLiveHints(localStorage.getItem(liveHintsKey) === "true"); } catch { /* use manual checks */ }
   }, []);
+
+  function changeLiveHints(enabled: boolean) {
+    setLiveHints(enabled);
+    try { localStorage.setItem(liveHintsKey, String(enabled)); } catch { /* keep the session preference */ }
+  }
 
   useEffect(() => {
     if (mode !== "listen") return;
@@ -273,7 +281,13 @@ export function ChoukaiStudio() {
               Nhấn Enter để kiểm tra. Nếu sai, câu sẽ tự phát lại. Nếu đúng, nhấn Enter lần nữa để sang câu tiếp theo.
             </p>
             <div className="choukai-prompt"><div className="choukai-prompt-top"><span><span className="choukai-prompt-number">{String(dictationIndex + 1).padStart(2, "0")}</span> {cue.speaker} · {clock(cue.start)}–{clock(cueEnd)}</span>{done.includes(dictationIndex) && <span className="choukai-done"><Check size={14} /> Đã đúng</span>}</div><div className="choukai-prompt-main"><button type="button" className="choukai-replay" onClick={replayCue} aria-label="Nghe lại câu"><Volume2 size={21} /> Nghe câu này</button><span>Alt + R để nghe lại khi đang gõ</span></div></div>
-            <label className="choukai-input-label" htmlFor="choukai-answer">Bạn nghe được gì?</label>
+            <div className="choukai-input-heading">
+              <label className="choukai-input-label" htmlFor="choukai-answer">Bạn nghe được gì?</label>
+              <label className="choukai-live-hints">
+                <input type="checkbox" checked={liveHints} onChange={event => changeLiveHints(event.target.checked)} />
+                Hiện lỗi khi sửa
+              </label>
+            </div>
             <div className="choukai-editor">
               <div className="choukai-writing">
                 <div ref={highlights} className="choukai-highlights" aria-hidden="true" lang="ja">
@@ -332,7 +346,7 @@ export function ChoukaiStudio() {
                   <span className={result.correct ? "is-perfect" : ""}>{result.score}%</span>
                 </div>
                 <p>Lần thử {attempts}{!result.correct && " · Chọn từng lỗi để đến chỗ cần sửa."}</p>
-                <details className="choukai-solution">
+                <details className="choukai-solution" open={result.correct}>
                   <summary><span>Xem đáp án</span><span>Ẩn đáp án</span></summary>
                   <div className="choukai-ja" lang="ja"><Japanese text={cue.ja} furigana={furigana} /></div>
                   <p className="choukai-result-vi">Nghĩa: {cue.vi}</p>
